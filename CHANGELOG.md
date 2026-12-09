@@ -2,6 +2,14 @@
 
 Osobna linia wersji (plik `versions/android`); historia wspolna wszystkich komponentow do 0.5.47: [CHANGELOG.md](CHANGELOG.md). Format sekcji: `## X.Y.Z - tytul` (workflow wydania wycina sekcje po numerze wersji).
 
+## 0.5.51 — tabele nastaw kotłów i kalkulator czasu podawania
+
+- Nowy ekran **Menu → Narzędzia → Tabele nastaw i czas podawania**: wybór typu kotła i modelu (26 modeli z instrukcji Tekla „Tabele nastaw kotłów serii BIO”, 02/2025), tabela nastaw modelu (czas podawania wg testu wydajności, powietrze min/max, podawanie fabryczne, moc, próg foto, dawka startowa).
+- Kalkulator czasu podawania: wpisujesz wagę paliwa z 10 min albo wynik testu [kg/h] (waga × 6); aplikacja podaje czas podawania z tabeli modelu (interpolacja między kolumnami) i podświetla najbliższą kolumnę. Ekran tylko do odczytu, nic nie jest zapisywane do kotła.
+- Wynik trafiający dokładnie w kolumnę tabeli podświetla tę kolumnę; wynik nietypowy dostaje **własną kolumnę** wstawioną we właściwym miejscu tabeli (czas interpolowany).
+- Typ kotła z rejestru `0x0004` (katalog modeli panelu) wybiera model w tabelach automatycznie, gdy jest pewny odpowiednik (można zmienić ręcznie).
+- Odstępstwa w tabelach producenta (prawdopodobne literówki w PDF) przepisane wiernie i oznaczone uwagą przy modelu.
+
 ## 0.5.50 — kafelek trybu na ekranach, przycisk „Podaj paliwo”
 
 - Ekrany Kocioł, CO 1–4 i CWU: ten sam kafelek zadanej z ikoną i nazwą trybu pracy; **dotknięcie otwiera wybór trybu** (jak dawny wiersz „Tryb pracy”). Z Pulpitu zniknął znacznik trybu na dużym kaflu kotła.
